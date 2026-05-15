@@ -1,0 +1,40 @@
+# ========================
+# Node / React
+# ========================
+frontend/node_modules/
+frontend/build/
+frontend/.env
+frontend/.env.local
+frontend/.env.production
+
+# ========================
+# Java / Spring Boot
+# ========================
+backend/target/
+backend/.env
+backend/*.jar
+backend/*.class
+backend/.mvn/wrapper/maven-wrapper.jar
+
+# ========================
+# Python / FastAPI
+# ========================
+ai-service/__pycache__/
+ai-service/*.pyc
+ai-service/.env
+ai-service/venv/
+ai-service/.venv/
+
+# ========================
+# Uploads / Generated
+# ========================
+backend/uploads/
+*.log
+
+# ========================
+# IDE / OS
+# ========================
+.idea/
+.vscode/
+*.DS_Store
+Thumbs.db
